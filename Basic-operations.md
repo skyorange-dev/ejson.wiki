@@ -1,3 +1,5 @@
+The following is a demonstration of the core operations within this library.
+
     #include "ejson.h"
     using namespace ejson;
 
