@@ -1,8 +1,8 @@
-#include "ejson.h"
-using namespace ejson;
+ #include "ejson.h"
+ using namespace ejson;
 
-int main
-{
+ int main
+ {
     //1.json文件创建与打开
     jsonfile test("./test.json");//该路径没有文件时自动创建只有一个null的文件
     //此时，test.json:
