@@ -28,17 +28,22 @@ The following is a demonstration of the core operations within this library.
         // At this point, test.json:
         //{"hello":" ejson!" }
 
-        // (4) Writing key-value pairs to the array
+        // (4) Writing empty values for key-value pairs
+        root["hello"]<<NUL; // Write to the key-value pair with key "hello" in the object
+        // At this point, test.json:
+        //{"hello":null}
+
+        // (5) Writing key-value pairs to the array
         root["hello"]<<EARRAY; // Write an empty array to the "jsonvalue" of the root
         // At this point, "test.json":
         //{"hello":[]}
 
-       // (5) Writing digital key-value pairs to the array
+       // (6) Writing digital key-value pairs to the array
        root["hello"]<<NIPAIR; // Insert a new key-value pair (a new digital key-value pair, which is to be inserted as a tail node) into the v part of the key with the value "hello", which is the array.
        // At this point, test.json:
        //{"hello":[null]}
 
-       // (5) Write an object at the key-value pair where the array digit key is 1
+       // (7) Write an object at the key-value pair where the array digit key is 1
        // Note that the array index starts from 1
        root["hello"][1]<<EOBJECT;
        // At this point, test.json:
