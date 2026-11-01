@@ -89,7 +89,7 @@ The following is a demonstration of the core operations within this library.
                     OBJECT, // Object
                     PAIR, // Key-value pair
                     NUL, // Null value
-
+                    ...
              }; */
 
              if (kv.v.GetVType() == NUL) // Determine the type through the interface. The type definition is as follows
