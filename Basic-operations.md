@@ -1,3 +1,5 @@
+ 以下是该库中的核心操作的演示
+
     #include "ejson.h"
     using namespace ejson;
 
