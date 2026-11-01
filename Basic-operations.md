@@ -1,7 +1,7 @@
-     #include "ejson.h"
-     using namespace ejson;
+    #include "ejson.h"
+    using namespace ejson;
 
-     int main
+    int main
     {
     //1.json文件创建与打开
     jsonfile test("./test.json");//该路径没有文件时自动创建只有一个null的文件
@@ -152,4 +152,4 @@
      
     
     return 0;//jsonfile是RAII的，在对象生命周期结束时自动会把更改的内容写入到文件中
-}
+    }
