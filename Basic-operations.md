@@ -133,14 +133,14 @@ The following is a demonstration of the core operations within this library.
              // Each time the root.IPairs() function is called, if the object still has key-value pairs, the corresponding keys and values will be written into std::ipair. If the end of the object is reached during the traversal, false will be returned and the for loop will be exited.
 
 
-            if (kv2.v.GetVType() == NUL)
+            if (kv.v.GetVType() == NUL)
             {
                   printf("I have obtained an empty value. The key is %d\n", kv.k);
             }
-            else if (kv2.v.GetVType() == STRING)
+            else if (kv.v.GetVType() == STRING)
             {
                   std::string a;
-                  kv2.v >> a;
+                  kv.v >> a;
                   printf("I have obtained a string: %s, with key as %d\n", a.c_str(), kv.k);
             }
 
