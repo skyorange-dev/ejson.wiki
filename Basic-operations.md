@@ -55,7 +55,7 @@ The following is a demonstration of the core operations within this library.
        // (1) Delete a certain field
        // At this point, test.json:
        //{"hello":[{}]}
-       //root["hello"][1]<<DELETE; // Just delete the corresponding structure. For example, here we can simply remove the objects within the array.
+       //root["hello"][1]<<DEL; // Just delete the corresponding structure. For example, here we can simply remove the objects within the array.
        // At this point, test.json:
        //{"hello":[]}
 
@@ -64,7 +64,7 @@ The following is a demonstration of the core operations within this library.
        // (2) Delete a part of the structure
        // At this point, test.json:
        //{"hello":[{}]}
-       //root["hello"]<<DELETE; // Just delete the corresponding structure. For example, here we can simply remove the unique key-value pair within the object.
+       //root["hello"]<<DEL; // Just delete the corresponding structure. For example, here we can simply remove the unique key-value pair within the object.
        // At this point, test.json:
        //{}
 
