@@ -56,6 +56,9 @@ Optimization Tip 2. Cache the jsonvalue node
         for(int i=0;i<5,i++)
         {
            list[i+1]["id"]=i+2; // By caching the nodes where the key-value pairs of the list are located in advance, we can directly search from the location of the list, which leads to higher efficiency.
+           // Cache expiration
+           // 1. The cache will not expire in a read-only environment, but the cache nodes may expire if a write operation is performed.
+           // 2. For a cache parent node root[a][b], if only a certain branch of root[a][b] is written to, such as root[a][b][c], then its parent node will not expire.
         }
         //
 
