@@ -15,7 +15,7 @@ Optimization technique 1. Directly write large chunks of JSON strings
         tem+="]";
         root<<JSTRING(tem.c_str()); // Write to the root using JSTRING
         // At this point, test.json:
-        //[{\"name":\"zhangshan\",\"id\"=1},{"name":"xiaoming","id"=2},{"name":"lishi","id"=3}]
+        //[{"name":"zhangshan","id"=1},{"name":"xiaoming","id"=2},{"name":"lishi","id"=3}]
         // Compared to writing each field separately, writing a large chunk of JSON string directly is the most efficient approach, because the underlying essence of ejson is to operate on string sequence lists.
 
         return 0;
@@ -40,7 +40,7 @@ Optimization Tip 2. Cache the jsonvalue node
         tem+="]}";
         root<<JSTRING(tem.c_str()); // Write to the root using JSTRING
         // At this point, test.json:
-        //{"list"=[{\"name":\"zhangshan\",\"id\"=1},{"name":"xiaoming","id"=2},{"name":"lishi","id"=3},{name":"xiaohong","id"=4},{name":"xiaozhang","id"=5}}
+        //{"list"=[{"name":"zhangshan","id"=1},{"name":"xiaoming","id"=2},{"name":"lishi","id"=3},{name":"xiaohong","id"=4},{name":"xiaozhang","id"=5}}
 
         // 1. No caching of access
         //std::string out;
