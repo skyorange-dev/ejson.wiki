@@ -137,29 +137,29 @@
         // Error codes
         enum error_code
         {
-            NORMAL = 0,       // Normal
-            ARRAY_FORMAT_ERROR,           // Array format error
-            OBJECT_FORMAT_ERROR,          // Object format error
-            JSTRING_READ_ERROR,           // JSON string read error
-            OBJECT_ACCESS_ERROR,          // Object access error
-            ARRAY_ACCESS_ERROR,           // Array access error
-            FILE_EMPTY_ERROR,             // Empty file error
-            ROOT_FORMAT_ERROR,            // Root node format error
-            STRING_WRITE_ERROR,           // String write error
-            INT_WRITE_ERROR,              // Integer write error
-            FLOAT_WRITE_ERROR,            // Float write error
-            NEW_IPAIR_ERROR,              // Insert new integer key-value pair error
-            NEW_PAIR_ERROR,               // Insert new key-value pair error
-            OBJECT_OUT_ERROR,             // Object out-of-bounds error
-            ARRAY_OUT_ERROR               // Array out-of-bounds error
+            NORMAL = 0,// Normal
+            ARRAY_FORMAT_ERROR,// Array format error
+            OBJECT_FORMAT_ERROR,// Object format error
+            JSTRING_READ_ERROR,// JSON string read error
+            OBJECT_ACCESS_ERROR,// Object access error
+            ARRAY_ACCESS_ERROR,// Array access error
+            FILE_EMPTY_ERROR,// Empty file error
+            ROOT_FORMAT_ERROR,// Root node format error
+            STRING_WRITE_ERROR,// String write error
+            INT_WRITE_ERROR,// Integer write error
+            FLOAT_WRITE_ERROR,// Float write error
+            NEW_IPAIR_ERROR,// Insert new integer key-value pair error
+            NEW_PAIR_ERROR,// Insert new key-value pair error
+            OBJECT_OUT_ERROR,// Object out-of-bounds error
+            ARRAY_OUT_ERROR// Array out-of-bounds error
         };
 
         typedef void (*error_func) (error_code);
 
         ...
 
-            // Get the current error code
-            inline error_code GetError();
+        // Get the current error code
+        inline error_code GetError();
 
         // Set the error callback function
         inline void SetErrorCallBack(error_func func);
